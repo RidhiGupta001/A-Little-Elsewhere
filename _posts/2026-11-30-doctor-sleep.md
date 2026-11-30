@@ -3,7 +3,7 @@ title: Doctor Sleep
 date: 2026-11-30T10:51:00.000+05:30
 category: Books
 description: "Another Stephen King classic "
-cover: /images/uploads/_doctor-sleep_-by-stephen-king-minimal-book-cover-by-kristian-goddard-.jpg
+cover: /images/uploads/doctor-sleep.jpg
 ---
 Hi,
 
